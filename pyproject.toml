@@ -1,0 +1,18 @@
+[project]
+name = "spritesheets"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Marcos020912",email = "marcos@example.com"}
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pillow (>=13.0.0,<14.0.0)",
+    "numpy (>=2.5.5,<3.0.0)",
+    "scipy (>=1.18.1,<2.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
